@@ -1,0 +1,5 @@
+:root { font: 16px/1.5 Arial, sans-serif; color: #172033; background: #f5f7fb; }
+* { box-sizing: border-box; } body { margin: 0; }
+.page { width: min(680px, calc(100% - 32px)); margin: 70px auto; } .eyebrow { margin: 0; color: #2563eb; font-weight: 700; }
+h1 { margin: 5px 0 8px; font-size: 36px; } .card { margin-top: 30px; padding: 28px; border: 1px solid #dbe3ef; border-radius: 14px; background: white; box-shadow: 0 12px 30px #1720330d; }
+.muted, footer { color: #667085; } .message { margin-top: 18px; color: #b45309; } .profile { display: flex; align-items: center; gap: 18px; } .profile img { width: 72px; height: 72px; border-radius: 50%; } button { padding: 10px 16px; border: 0; border-radius: 7px; color: white; background: #2563eb; cursor: pointer; } footer { margin-top: 24px; font-size: 14px; }
